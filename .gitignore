@@ -1,0 +1,6 @@
+# 目录
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
+
+# 文件
