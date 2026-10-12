@@ -1,0 +1,5 @@
+# Files here are generated at build time by `npm run sync:favicons` and must not be committed.
+# This .gitignore is kept so that a fresh clone already has the directory
+# (Git does not track empty directories).
+*
+!.gitignore

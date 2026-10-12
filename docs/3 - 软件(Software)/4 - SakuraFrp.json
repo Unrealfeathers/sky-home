@@ -1,0 +1,11 @@
+{
+    "name_cn": "SakuraFrp",
+    "name_en": "SakuraFrp",
+    "url": "https://www.natfrp.com/",
+    "faviconUrl": "https://www.natfrp.com/favicon.ico",
+    "description_cn": "Sakura Frp 是一个免费的内网穿透工具专业为您提供内网穿透服务。",
+    "description_en": "Sakura Frp is a free intranet penetration tool that professionally provides intranet penetration services for you.",
+    "language": "中文",
+    "access": "直连",
+    "auth": "需注册"
+}

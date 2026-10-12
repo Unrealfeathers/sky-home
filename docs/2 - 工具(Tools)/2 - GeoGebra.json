@@ -1,0 +1,11 @@
+{
+    "name_cn": "GeoGebra",
+    "name_en": "GeoGebra",
+    "url": "https://www.geogebra.org/",
+    "faviconUrl": "https://www.geogebra.org/sp-assets/assets/images/ogImage.c3863704.png",
+    "description_cn": "用于课堂活动、函数绘图、几何作图、协作白板等功能的免费数字工具。",
+    "description_en": "Free digital tools for class activities, graphing, geometry, collaborative whiteboard and more.",
+    "language": "中英",
+    "access": "直连",
+    "auth": ""
+}

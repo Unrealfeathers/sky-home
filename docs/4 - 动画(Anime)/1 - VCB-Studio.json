@@ -1,0 +1,11 @@
+{
+    "name_cn": "VCB-Studio",
+    "name_en": "VCB-Studio",
+    "url": "https://vcb-s.com/",
+    "faviconUrl": "local/favicon-vcb.png",
+    "description_cn": "VCB-Studio - 大家一起实现的故事！",
+    "description_en": "VCB-Studio - A Story That Everyone Makes Come True!",
+    "language": "中文",
+    "access": "直连",
+    "auth": "免注册"
+}

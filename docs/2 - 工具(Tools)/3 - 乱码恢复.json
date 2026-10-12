@@ -1,0 +1,11 @@
+{
+    "name_cn": "乱码恢复",
+    "name_en": "乱码恢复",
+    "url": "http://www.mytju.com/classCode/tools/messyCodeRecover.asp",
+    "faviconUrl": "local/favicon.png",
+    "description_cn": "用于用于恢复多种编码格式的乱码。",
+    "description_en": "Used to recover garbled text in multiple encoding formats.",
+    "language": "中文",
+    "access": "直连",
+    "auth": ""
+}

@@ -1,0 +1,21 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "undici": "^8.11.2",
+    "vitepress": "^1.6.4"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "npm run sync:favicons && vitepress build",
+    "docs:build:offline": "vitepress build",
+    "docs:preview": "vitepress preview",
+    "sync:favicons": "node scripts/sync-favicons.mjs",
+    "sync:favicons:proxy": "node scripts/sync-favicons.mjs --proxy=http://127.0.0.1:10808",
+    "check:data": "node --experimental-strip-types scripts/check-data.mts",
+    "check:i18n": "node --experimental-strip-types scripts/check-i18n.mts",
+    "check": "npm run check:data && npm run check:i18n"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "name_cn": "Fanbox",
+    "name_en": "Fanbox",
+    "url": "https://www.fanbox.cc/",
+    "faviconUrl": "https://s.pximg.net/common/images/fanbox/favicon.ico",
+    "description_cn": "支持创作者的创作活动的粉丝交流平台",
+    "description_en": "A community to support creators' activities",
+    "language": "中英",
+    "access": "代理",
+    "auth": "需注册"
+}

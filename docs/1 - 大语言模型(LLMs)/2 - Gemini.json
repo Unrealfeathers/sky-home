@@ -1,0 +1,11 @@
+{
+    "name_cn": "Gemini",
+    "name_en": "Gemini",
+    "url": "https://gemini.google.com/app/",
+    "faviconUrl": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+    "description_cn": "认识 Gemini：Google 旗下的 AI 助理。在写作、规划和开展头脑风暴等方面获得帮助。体验生成式 AI 的强大功能。",
+    "description_en": "Meet Gemini, Google's AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+    "language": "中英",
+    "access": "代理",
+    "auth": "需注册"
+}

@@ -1,0 +1,11 @@
+{
+    "name_cn": "Yandex",
+    "name_en": "Yandex",
+    "url": "https://yandex.com/",
+    "faviconUrl": "https://yandex.com/favicon.ico",
+    "description_cn": "Yandex 可以找到任何内容：网页、图片、音乐、商品。解决任何问题——从日常生活难题到科学研究课题。",
+    "description_en": "Yandex finds anything: webpages, images, music, good. Solve any problem — from everyday to a scientific one.",
+    "language": "英文",
+    "access": "直连",
+    "auth": ""
+}

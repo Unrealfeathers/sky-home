@@ -1,0 +1,11 @@
+{
+    "name_cn": "Ventoy",
+    "name_en": "Ventoy",
+    "url": "https://www.ventoy.net/",
+    "faviconUrl": "https://www.ventoy.net/favicon.ico",
+    "description_cn": "Ventoy 是一款用于制作 ISO 文件启动盘的开源工具。有了 Ventoy，你无需反复格式化磁盘，只需要将 ISO 文件复制到 U 盘中即可直接引导启动。",
+    "description_en": "Ventoy is an open source tool to create bootable USB drive for ISO files. With ventoy, you don't need to format the disk again and again, you just need to copy the iso file to the USB drive and boot it.",
+    "language": "中英",
+    "access": "直连",
+    "auth": ""
+}

@@ -1,0 +1,11 @@
+{
+    "name_cn": "深度求索",
+    "name_en": "DeepSeek",
+    "url": "https://chat.deepseek.com/",
+    "faviconUrl": "https://fe-static.deepseek.com/chat/icon-180.png",
+    "description_cn": "深度求索（DeepSeek）助力编程代码开发、创意写作、文件处理等任务，支持文件上传及长文本对话，随时为您提供高效的AI支持。",
+    "description_en": "Chat with DeepSeek AI – your intelligent assistant for coding, content creation, file reading, and more. Upload documents, engage in long-context conversations, and get expert help in AI, natural language processing, and beyond.",
+    "language": "中英",
+    "access": "直连",
+    "auth": "需注册"
+}

@@ -1,0 +1,11 @@
+{
+    "name_cn": "必应",
+    "name_en": "Bing",
+    "url": "https://www.bing.com/",
+    "faviconUrl": "https://www.bing.com/favicon.ico",
+    "description_cn": "使用 Microsoft Bing 进行搜索，并借助 AI 的力量获取信息，探索网页、图片、视频、地图等丰富内容。",
+    "description_en": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more.",
+    "language": "中英",
+    "access": "直连",
+    "auth": ""
+}

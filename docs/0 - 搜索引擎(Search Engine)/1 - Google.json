@@ -1,0 +1,11 @@
+{
+    "name_cn": "谷歌",
+    "name_en": "Google",
+    "url": "https://www.google.com/",
+    "faviconUrl": "https://www.google.com/favicon.ico",
+    "description_cn": "探索全球信息，涵盖网页、图片、视频及更多内容。",
+    "description_en": "Search the world's information, including webpages, images, videos and more.",
+    "language": "中英",
+    "access": "代理",
+    "auth": ""
+}

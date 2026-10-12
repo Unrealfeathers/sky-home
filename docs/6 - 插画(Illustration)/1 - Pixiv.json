@@ -1,0 +1,11 @@
+{
+    "name_cn": "Pixiv",
+    "name_en": "Pixiv",
+    "url": "https://www.pixiv.net/",
+    "faviconUrl": "https://www.pixiv.net/favicon.ico",
+    "description_cn": "Pixiv 是全球规模最大的作品交流社区，用户可于此投稿或浏览插画、漫画、小说作品，并体验其中的乐趣。",
+    "description_en": "Pixiv is one of the world's largest art communities, where you can enjoy browsing and posting illustrations, manga, and novels.",
+    "language": "中英",
+    "access": "代理",
+    "auth": "需注册"
+}

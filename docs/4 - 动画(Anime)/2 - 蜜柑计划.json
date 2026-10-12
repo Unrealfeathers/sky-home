@@ -1,0 +1,11 @@
+{
+    "name_cn": "蜜柑计划",
+    "name_en": "Mikan Project",
+    "url": "https://mikanani.me/",
+    "faviconUrl": "https://mikanani.me/images/favicon.ico?v=2",
+    "description_cn": "蜜柑计划：新一代的动漫下载站",
+    "description_en": "Mikan Project: A Next-Generation Anime Download Site",
+    "language": "中文",
+    "access": "代理",
+    "auth": "免注册"
+}

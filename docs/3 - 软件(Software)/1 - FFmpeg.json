@@ -1,0 +1,11 @@
+{
+    "name_cn": "FFmpeg",
+    "name_en": "FFmpeg",
+    "url": "https://ffmpeg.org/",
+    "faviconUrl": "https://ffmpeg.org/favicon.ico",
+    "description_cn": "FFmpeg 是领先的多媒体框架，能够对人类和机器所创造的几乎所有内容进行解码、编码、转码、封装、解封装、流化、过滤和播放。",
+    "description_en": "FFmpeg is the leading multimedia framework, able to decode, encode, transcode, mux, demux, stream, filter and play pretty much anything that humans and machines have created.",
+    "language": "英文",
+    "access": "直连",
+    "auth": ""
+}

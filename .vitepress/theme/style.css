@@ -1,0 +1,209 @@
+/**
+ * 全局样式: 设计令牌 + 基础重置.
+ *
+ * 这里是唯一的设计令牌来源 (颜色, 圆角, 间距, 断点高度).
+ * 组件里的 scoped 样式与 docs/index.md 只消费 var(--*), 想换配色只改这一个文件.
+ */
+
+:root {
+  /* ---- 品牌色阶 ---- */
+  --sky-100: #eef1ff;
+  --sky-200: #dfe4ff;
+  --sky-300: #c7cfff;
+  --sky-400: #aac4ff;
+  --sky-500: #8fa3f5;
+  --sky-600: #6b7ae8;
+
+  /* ---- 语义色 ---- */
+  --c-bg: #f4f6fc;
+  --c-surface: #ffffff;
+  --c-surface-2: #f8f9ff;
+  /* 图标底座: 比卡片略深, 让白色/透明的站点图标也能看清 */
+  --c-icon-tile: #e9edf9;
+  --c-border: #e4e8f5;
+  --c-text: #1f2540;
+  --c-text-soft: #5b6382;
+  --c-text-mute: #8b93b0;
+  --c-accent: var(--sky-600);
+  --c-accent-soft: var(--sky-100);
+  --c-accent-contrast: #ffffff;
+
+  /* 标签按轴区分色调, 一眼能分清「能不能直连 / 什么语言 / 要不要注册」 */
+  --c-tag-access: #0f9d76;
+  --c-tag-access-bg: #e6f7f1;
+  --c-tag-lang: #3b6fe0;
+  --c-tag-lang-bg: #e8efff;
+  --c-tag-auth: #b06bd6;
+  --c-tag-auth-bg: #f5eafc;
+
+  /* ---- 尺寸 ---- */
+  --header-h: 64px;
+  /* 顶部主导航栏与页面首块内容之间的留白 */
+  --content-gap-top: 28px;
+  /* 主内容与侧栏 / 窗口边缘之间的横向留白 */
+  --content-gap-x: 28px;
+  --sidebar-w: 200px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(31, 37, 64, 0.06);
+  --shadow-md: 0 6px 20px -8px rgba(31, 37, 64, 0.18);
+  --shadow-lg: 0 18px 40px -18px rgba(31, 37, 64, 0.28);
+  --ring: 0 0 0 3px rgba(143, 163, 245, 0.4);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* 让浏览器把滚动条, 表单控件, 默认底色也按当前主题渲染 */
+  color-scheme: light;
+}
+
+/* 深色令牌.
+   三态切换的关键: .light / .dark 都由 index 上的脚本加, 且必须能盖住系统偏好,
+   所以深色只有这一处定义, 两种触发方式并列在选择器里:
+     :root.dark        - 用户显式选了深色
+     :root:not(.light) - 用户没显式选浅色时跟随系统 (媒体查询里那一份) */
+:root.dark {
+  color-scheme: dark;
+
+  --c-bg: #10131f;
+  --c-surface: #1a1e2e;
+  --c-surface-2: #212639;
+  --c-icon-tile: #2f364d;
+  --c-border: #2c3348;
+  --c-text: #eef1ff;
+  --c-text-soft: #a9b1cc;
+  --c-text-mute: #7b83a0;
+  --c-accent: var(--sky-400);
+  --c-accent-soft: rgba(170, 196, 255, 0.14);
+  --c-accent-contrast: #131726;
+
+  --c-tag-access: #4fd1a5;
+  --c-tag-access-bg: rgba(79, 209, 165, 0.14);
+  --c-tag-lang: #8fb0ff;
+  --c-tag-lang-bg: rgba(143, 176, 255, 0.14);
+  --c-tag-auth: #cf9bf0;
+  --c-tag-auth-bg: rgba(207, 155, 240, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 20px -8px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 18px 40px -18px rgba(0, 0, 0, 0.6);
+  --ring: 0 0 0 3px rgba(143, 163, 245, 0.35);
+}
+
+/* 跟随系统: 仅在用户没显式选浅色时生效. */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+
+    --c-bg: #10131f;
+    --c-surface: #1a1e2e;
+    --c-surface-2: #212639;
+    --c-icon-tile: #2f364d;
+    --c-border: #2c3348;
+    --c-text: #eef1ff;
+    --c-text-soft: #a9b1cc;
+    --c-text-mute: #7b83a0;
+    --c-accent: var(--sky-400);
+    --c-accent-soft: rgba(170, 196, 255, 0.14);
+    --c-accent-contrast: #131726;
+
+    --c-tag-access: #4fd1a5;
+    --c-tag-access-bg: rgba(79, 209, 165, 0.14);
+    --c-tag-lang: #8fb0ff;
+    --c-tag-lang-bg: rgba(143, 176, 255, 0.14);
+    --c-tag-auth: #cf9bf0;
+    --c-tag-auth-bg: rgba(207, 155, 240, 0.14);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px -8px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 18px 40px -18px rgba(0, 0, 0, 0.6);
+    --ring: 0 0 0 3px rgba(143, 163, 245, 0.35);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-h: 56px;
+    --content-gap-top: 20px;
+    --content-gap-x: 16px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--c-bg);
+  color: var(--c-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+  border-radius: var(--radius-sm);
+}
+
+/* 抽屉打开时锁滚动 (Layout.vue 在移动端切换 .nav-locked) */
+body.nav-locked {
+  overflow: hidden;
+}
+
+/* 滚动条: 桌面端细一点, 不抢视觉 */
+@supports (scrollbar-width: thin) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--sky-300) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
