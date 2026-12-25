@@ -1,0 +1,11 @@
+{
+    "name_cn": "ChatGPT",
+    "name_en": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "faviconUrl": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-48x48.7d42b2e65f.png",
+    "description_cn": "使用 ChatGPT 回答问题、写作、创建图像、完成工作和编写代码——一切尽在一处。",
+    "description_en": "Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place.",
+    "language": "中英",
+    "access": "代理",
+    "auth": "需注册"
+}
